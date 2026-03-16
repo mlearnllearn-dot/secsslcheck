@@ -1,0 +1,16 @@
+fastapi==0.110.0
+uvicorn==0.27.1
+
+# SSL
+pyopenssl==23.3.0
+cryptography==41.0.7
+
+# Networking
+requests==2.31.0
+
+# OpenAI (FIXED)
+openai==1.12.0
+httpx==0.27.0
+
+# Env
+python-dotenv==1.0.1
